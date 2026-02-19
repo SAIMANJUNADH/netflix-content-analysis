@@ -19,24 +19,6 @@ The objective is to analyze how Netflix has expanded its content library over ti
 
 The dataset contains metadata for Netflix titles, including release year, genre classification, duration, country of production, and maturity rating.
 
-Column Description
-
-Column Name	                Description
-
-show_id	                    Unique identifier for each title
-type	                    Content type (Movie or TV Show)
-title	                    Title of the content
-director	                Director of the title
-cast	                    Main cast members
-country	                    Country of production
-date_added              	Date the title was added to Netflix
-release_year	            Original release year
-rating	                    Audience maturity rating
-duration	                Duration (minutes or seasons)
-listed_in	                Genre category
-description	                Brief summary of the content
-
-
 🛠 Technologies Used
 
     Python
